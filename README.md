@@ -126,8 +126,8 @@ Grounded in contemporary literature (*NeurIPS / ICML / ICLR / AAAI*), the projec
 
 ### 1. Environment Setup
 ```bash
-git clone https://github.com/PranayGupta987/deep-rl-advances.git
-cd deep-rl-advances
+git clone https://github.com/Idhant-Mehta/deep-rl-advances-DQN.git
+cd deep-rl-advances-DQN
 pip install -r requirements.txt
 ```
 
